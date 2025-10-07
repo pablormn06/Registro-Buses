@@ -1,0 +1,92 @@
+/*
+ * ESTILOS GLOBALES
+ */
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Usar min-height para mejor compatibilidad con el teclado virtual del móvil */
+    min-height: 100vh;
+    margin: 0;
+    /* Añadir un padding general para evitar que el contenido toque los bordes en móviles */
+    padding: 20px; 
+    box-sizing: border-box;
+}
+
+form {
+    background: white;
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px; /* Limita el ancho máximo para pantallas grandes */
+    margin: auto; 
+}
+
+h2 {
+    margin-bottom: 1em;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.8em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="date"] {
+    appearance: none;
+}
+
+
+button {
+    width: 100%;
+    padding: 1em;
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+#success-message {
+    text-align: center;
+    color: #28a745;
+    font-weight: bold;
+}
+
+
+/*
+ * MEDIA QUERY PARA PANTALLAS DE MÓVIL (<= 480px de ancho)
+ * Transforma el formulario para que se sienta como una aplicación nativa.
+ */
+@media (max-width: 480px) {
+    form {
+        border-radius: 0; /* Sin esquinas redondeadas */
+        box-shadow: none; /* Sin sombra */
+        padding: 1.5em; /* Ligeramente menos padding */
+    }
+
+    body {
+        padding: 0; /* Elimina el padding del body */
+        /* Asegura que el contenido se alinee al inicio, no al centro, para mejor manejo del teclado virtual */
+        align-items: flex-start;
+    }
+}

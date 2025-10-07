@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro de Viaje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="travel-form">
+        <h2>Registro de Viaje</h2>
+
+        <label for="NºLINEA">Nº de Línea</label>
+        <input type="text" id="NºLINEA" name="NºLINEA" required>
+
+        <label for="NºCOCHE">Nº de Coche</label>
+        <input type="text" id="NºCOCHE" name="NºCOCHE" required>
+
+        <label for="FECHA">Fecha</label>
+        <input type="date" id="FECHA" name="FECHA" required>
+
+        <label for="DESTINO">Destino</label>
+        <input type="text" id="DESTINO" name="DESTINO" required>
+
+        <label for="EMPRESA">Empresa</label>
+        <input type="text" id="EMPRESA" name="EMPRESA" required>
+
+        <button type="submit">Enviar Registro</button>
+        <p id="success-message" style="display:none;">¡Registro enviado con éxito!</p>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
